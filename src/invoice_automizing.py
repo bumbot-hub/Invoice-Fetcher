@@ -63,6 +63,7 @@ class autopayAutomation:
         self.driver.find_element(By.XPATH,'//button[@type="submit"]').click()
         time.sleep(1)
 
+
     def downloadInvoices(self):
         # directory="C:\Program Files\Autopay"
         pages = self.driver.find_elements(By.XPATH, '//div[@class="pagination-pages"]//a')
